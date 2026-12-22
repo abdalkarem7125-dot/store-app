@@ -1,16 +1,15 @@
 class AppConfig {
   AppConfig._();
 
-  // رابط Google Sheets المنشور بصيغة CSV.
-  static const String productsCsvUrl =
-      'https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/export?format=csv';
+  // ضع رابط Google Sheets المنشور بصيغة CSV هنا.
+  static const String productsCsvUrl = '';
 
-  // رقم واتساب المتجر بصيغة دولية دون علامة +.
-  static const String whatsappNumber = '967777000000';
+  // ضع رقم واتساب المتجر بصيغة دولية دون علامة + أو مسافات.
+  static const String whatsappNumber = '';
 
   // اختياري: رابط نشر Google Apps Script لتسجيل الطلبات.
   static const String ordersScriptUrl = '';
 
-  static const String storeName = 'متجر صنعاء';
-  static const String currency = 'ريال';
+  static const String storeName = 'متجري';
+  static const String currency = 'ر.ي';
 }
